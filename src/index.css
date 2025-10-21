@@ -1,3 +1,35 @@
+.bg-simple-dark {
+  background: linear-gradient(135deg, #1e293b, #334155); /* dark blue-gray to slightly lighter */
+}
+
+
+.text-outline {
+  -webkit-text-stroke: 2px rgb(197, 197, 197); /* Black outline */
+  text-stroke: 2px gray;          /* fallback */
+}
+
+
+@keyframes moneyFall {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 100%; }
+}
+
+.animate-money {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><text x="0" y="15" font-size="16" fill="gold">$</text></svg>');
+  background-size: 20px 20px;
+  animation: moneyFall 3s linear infinite;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 2.0s ease-out forwards;
+}
+
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   font-synthesis: none;
