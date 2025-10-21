@@ -1,8 +1,27 @@
-# React + Vite
+# React 100 Change Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React** project to calculate change due from a payment. Enter the amount due and the amount received, and the app will break down the total change into bills and coins.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+
+- Enter **Amount Due** and **Amount Received**.
+- Calculates total change due.
+- Breaks down change into:
+  - Twenty Dollar Bills
+  - Ten Dollar Bills
+  - Five Dollar Bills
+  - Dollars
+  - Quarters
+  - Dimes
+  - Nickels
+  - Pennies
+- Handles cases where the received amount is less than due.
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Rivera2017/react-100-change-calculator-project.git
+cd react-100-change-calculator-project
